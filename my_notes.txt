@@ -1,0 +1,4 @@
+Tarea: Trabajo con Archivos de Texto en Python.
+1. Escritura de Archivo de Texto.
+2.Lectura de Archivo de Texto.
+3. Asegúrate de cerrar el archivo my_notes.txt después de realizar las operaciones necesarias.
